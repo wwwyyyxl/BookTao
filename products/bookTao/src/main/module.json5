@@ -1,0 +1,52 @@
+{
+  "module": {
+    "name": "bookTao",
+    "type": "entry",
+    "description": "$string:module_desc",
+    "mainElement": "BookTaoAbility",
+    "deviceTypes": [
+      "phone",
+      "tablet",
+      "2in1"
+    ],
+    "deliveryWithInstall": true,
+    "installationFree": false,
+    "pages": "$profile:main_pages",
+    "abilities": [
+      {
+        "name": "BookTaoAbility",
+        "srcEntry": "./ets/booktaoability/BookTaoAbility.ets",
+        "description": "$string:BookTaoAbility_desc",
+        "icon": "$media:layered_image",
+        "label": "$string:BookTaoAbility_label",
+        "startWindowIcon": "$media:startIcon",
+        "startWindowBackground": "$color:start_window_background",
+        "exported": true,
+        "skills": [
+          {
+            "entities": [
+              "entity.system.home"
+            ],
+            "actions": [
+              "ohos.want.action.home"
+            ]
+          }
+        ]
+      }
+    ],
+    "extensionAbilities": [
+      {
+        "name": "BookTaoBackupAbility",
+        "srcEntry": "./ets/booktaobackupability/BookTaoBackupAbility.ets",
+        "type": "backup",
+        "exported": false,
+        "metadata": [
+          {
+            "name": "ohos.extension.backup",
+            "resource": "$profile:backup_config"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "BookTaoAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "BookTaoAbility_label",
+      "value": "label"
+    }
+  ]
+}
